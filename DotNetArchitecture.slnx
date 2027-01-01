@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/DotNetArchitecture.Api/DotNetArchitecture.Api.csproj" />
+  <Project Path="src/DotNetArchitecture.Application/DotNetArchitecture.Application.csproj" Id="3a4ebeb5-33a5-4394-9d49-6c7cf753353f" />
+  <Project Path="src/DotNetArchitecture.Domain/DotNetArchitecture.Domain.csproj" Id="25fcd944-3eff-4830-97fb-3fdcfa01608b" />
+  <Project Path="src/DotNetArchitecture.Infrastructure/DotNetArchitecture.Infrastructure.csproj" Id="11f26a39-fd10-453b-ab7d-d77457e115bf" />
+</Solution>
